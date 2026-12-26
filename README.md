@@ -6,12 +6,9 @@ A full-stack pizza ordering web application designed to deliver a smooth and int
 
 ## 🎥 Demo
 
-A short demo video showcasing the core functionality of the application (browsing pizzas, adding to cart, and placing orders) is included in this repository.
+[▶️ Watch the demo video](DEMO_VIDEO_LINK)
 
-> The demo video is tracked using **Git Large File Storage (Git LFS)** to efficiently manage media assets without bloating the repository size.
-
-📁 Demo location: `demo/`  
-🎬 File format: `.mp4` (managed via Git LFS)
+<!-- TODO: upload the demo (YouTube unlisted, or drag a short clip into this README on GitHub) and replace DEMO_VIDEO_LINK -->
 
 ---
 
@@ -58,8 +55,8 @@ Setup Instructions
 
 Clone the repository
 
-git clone <your-repo-url>
-cd DavidsPizza
+git clone https://github.com/DavidTertial/davids-pizza.git
+cd davids-pizza
 
 Run the Backend (API)
 
@@ -88,3 +85,5 @@ Using the App 1. Start both the backend and frontend servers 2. Open the fronten
 
 This project is for educational use.
 Feel free to explore, modify, and learn from it.
+
+<!-- TODO: if this app started from a course or tutorial (the api/ folder matches a well-known React course setup), credit it here -->
